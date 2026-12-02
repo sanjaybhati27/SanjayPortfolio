@@ -159,7 +159,6 @@ function App() {
       </nav>
 
       <main>
-        {/* HER
         {/* PREMIUM HERO */}
 
         <section className="hero premium-hero" id="home">
@@ -260,107 +259,6 @@ function App() {
                 <div>
                   <strong>Always Building</strong>
                   <small>Always Learning</small>
-                </div>
-              </div>
-            </div>
-          </div>
-        </section>O */
-
-        <section className="hero" id="home">
-          <div className="hero-content">
-            <p className="eyebrow">
-              <span className="eyebrow-line" />
-              WELCOME TO MY PORTFOLIO
-            </p>
-
-            <h1>
-              Hi, I'm <span>Sanjay Bhati.</span>
-            </h1>
-
-            <h2>
-              Software Developer <span className="hero-divider">|</span> AI
-              Enthusiast
-            </h2>
-
-            <p className="hero-description">
-              I am a Computer Science Engineering student passionate about
-              building intelligent applications, solving real-world problems
-              and exploring emerging technologies.
-            </p>
-
-            <div className="hero-buttons">
-              <a href="#projects" className="primary-btn">
-                Explore My Work <span>↗</span>
-              </a>
-
-              <a href="#contact" className="secondary-btn">
-                Contact Me
-              </a>
-
-              <a
-                href="/Sanjay_Bhati_Resume.pdf"
-                download="Sanjay_Bhati_Resume.pdf"
-                className="secondary-btn"
-              >
-                Resume ↓
-              </a>
-            </div>
-
-            <div className="social-links">
-              <a
-                href="https://github.com/sanjaybhati27"
-                target="_blank"
-                rel="noreferrer"
-              >
-                GitHub ↗
-              </a>
-
-              <a
-                href="https://www.linkedin.com/in/sanjay-bhati-61a987307/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                LinkedIn ↗
-              </a>
-
-              <a href="mailto:sanjaybhati16801@gmail.com">
-                Email ↗
-              </a>
-            </div>
-
-            <div className="hero-note">
-              <span className="note-dot" />
-              Open to internship opportunities
-            </div>
-          </div>
-
-          <div className="hero-visual">
-            <div className="hero-decoration decoration-one" />
-            <div className="hero-decoration decoration-two" />
-
-            <div className="profile-card">
-              <div className="profile-image-wrap">
-                <img
-                  src={sanjayPhoto}
-                  alt="Sanjay Bhati"
-                  className="profile-photo"
-                />
-              </div>
-
-              <div className="profile-caption">
-                COMPUTER SCIENCE ENGINEER
-              </div>
-
-              <div className="availability">
-                <span />
-                Available for opportunities
-              </div>
-
-              <div className="floating-card">
-                <span>✦</span>
-                <div>
-                  <strong>Building the Future</strong>
-                  <small>One project at a time</small>
                 </div>
               </div>
             </div>
