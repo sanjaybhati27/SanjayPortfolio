@@ -5,15 +5,19 @@
    GLOBAL
 ================================ */
 
-:root {
-  --bg: #080d19;
-  --bg-light: #0d1627;
-  --card: #111d30;
-  --cyan: #40d5d0;
-  --cyan-light: #8af5ed;
-  --white: #f5f7ff;
-  --muted: #aab5c5;
-  --border: rgba(64, 213, 208, 0.15);
+  :root {
+  --bg: #070D1A;
+  --bg-light: #0B1426;
+  --card: #111E35;
+
+  /* Electric Blue Theme */
+  --cyan: #3B82F6;
+  --cyan-light: #93C5FD;
+
+  --white: #F5F8FF;
+  --muted: #A8B6CC;
+
+  --border: rgba(59, 130, 246, 0.20);
 }
 
 * {
@@ -43,7 +47,11 @@ body {
   width: 100%;
   overflow: hidden;
   background:
-    radial-gradient(ellipse at 85% 8%, rgba(64, 213, 208, 0.07), transparent 30%),
+    radial-gradient(
+      ellipse at 85% 8%,
+      rgba(59, 130, 246, 0.10),
+      transparent 30%
+    ),
     var(--bg);
 }
 
@@ -223,13 +231,13 @@ button, a {
 
 .primary-btn:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 28px rgba(64,213,208,0.28);
+  box-shadow: 0 8px 28px rgba(59,130,246,0.28);
 }
 
 .secondary-btn {
   background: transparent;
   color: var(--cyan);
-  border: 1px solid rgba(64,213,208,0.45);
+  border: 1px solid rgba(59,130,246,0.45);
 }
 
 .secondary-btn:hover {
@@ -298,7 +306,7 @@ button, a {
   height: 370px;
   padding: 7px;
   border-radius: 170px 170px 25px 25px;
-  background: linear-gradient(145deg, var(--cyan), #173f5a, #182b48);
+  background: linear-gradient(145deg, var(--cyan), #1e40af, #182b48);
   box-shadow: 0 0 65px rgba(64,213,208,0.15);
   overflow: hidden;
 }
@@ -1524,7 +1532,7 @@ footer p,
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #67e8f9;
+  color: #60a5fa;
   font-weight: 600;
   text-decoration: none;
   transition: all 0.3s ease;
