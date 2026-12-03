@@ -616,6 +616,9 @@ function App() {
 
         {/* CONTACT */}
 
+        
+        {/* CONTACT */}
+
         <section className="contact section" id="contact">
           <div className="contact-decoration" />
 
@@ -630,34 +633,28 @@ function App() {
             exciting technology projects. Feel free to get in touch!
           </p>
 
-         <div className="contact-buttons">
-  <a
-    className="primary-btn"
-    href="mailto:sanjaybhati16801@gmail.com"
-  >
-    Let's Talk <span>↗</span>
-  </a>
+          <div className="contact-buttons">
+            <a
+              className="primary-btn"
+              href="mailto:sanjaybhati16801@gmail.com"
+            >
+              Let's Talk <span>↗</span>
+            </a>
 
-  <a
-    href="/Sanjay_Bhati_Resume.pdf"
-    download="Sanjay_Bhati_Resume.pdf"
-    className="secondary-btn"
-  >
-    Download Resume ↓
-  </a>
-</div>
-  href="/Sanjay_Bhati_Resume.pdf"
-  download="Sanjay_Bhati_Resume.pdf"
-  className="btn btn-primary"
->
-  Download Resume
-</a>
+            <a
+              href="/Sanjay_Bhati_Resume.pdf"
+              download="Sanjay_Bhati_Resume.pdf"
+              className="secondary-btn"
+            >
+              Download Resume ↓
+            </a>
           </div>
 
           <p className="contact-email">
             sanjaybhati16801@gmail.com
           </p>
         </section>
+
       </main>
 
       {/* FOOTER */}
